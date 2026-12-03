@@ -76,3 +76,13 @@ html:not(.js) .reveal{opacity:1!important;transform:none!important}
 .hero__content{padding-top:112px}
 .hero__title{font-size:clamp(3rem,15vw,4.5rem)}
 }
+/* Original navbar identity */
+.navbar__brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',Georgia,serif;font-size:1.05rem;font-weight:500;color:var(--burgundy);text-decoration:none;min-height:44px}
+.navbar__logo.navbar__brand{width:auto;height:auto;overflow:visible;margin-right:28px;white-space:nowrap}
+.navbar__brand::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
+[class*="project-page"] .navbar__brand{color:#f3ece4}
+/* Hero logo lockup */
+.hero__identity{display:flex;align-items:center;gap:clamp(14px,2vw,24px);margin-bottom:20px}
+.hero__identity-mark{display:block;width:clamp(58px,6vw,74px);height:clamp(58px,6vw,74px);flex:0 0 auto;line-height:0}
+.hero__identity-mark img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transform:none}
+.hero__identity .hero__title{margin:0}
