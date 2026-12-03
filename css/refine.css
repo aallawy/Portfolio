@@ -82,7 +82,7 @@ html:not(.js) .reveal{opacity:1!important;transform:none!important}
 .navbar__brand::before{content:"";width:10px;height:10px;border-radius:50%;background:currentColor}
 [class*="project-page"] .navbar__brand{color:#f3ece4}
 /* Hero logo lockup */
-.hero__identity{display:flex;align-items:center;gap:clamp(14px,2vw,24px);margin-bottom:20px}
-.hero__identity-mark{display:block;width:clamp(58px,6vw,74px);height:clamp(58px,6vw,74px);flex:0 0 auto;line-height:0}
-.hero__identity-mark img{display:block;width:100%;height:100%;object-fit:contain;object-position:center;transform:none}
+.hero__identity{display:flex;flex-direction:column;align-items:flex-start;gap:16px;margin-bottom:20px}
+.hero__identity-mark{display:block;width:clamp(96px,10vw,124px);height:clamp(96px,10vw,124px);flex:0 0 auto;line-height:0}
+.hero__identity-mark img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center;transform:none}
 .hero__identity .hero__title{margin:0}
